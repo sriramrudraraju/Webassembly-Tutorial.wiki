@@ -1,0 +1,7 @@
+1. [Google Codelabs](https://codelabs.developers.google.com/codelabs/web-assembly-intro/index.html?index=..%2F..%2Findex#0)
+2. [Understanding asm.js](https://www.sitepoint.com/understanding-asm-js/)
+3. [Wasm Explorer](https://mbebenita.github.io/WasmExplorer/)
+4. [Getting started with webassembly](https://tutorialzine.com/2017/06/getting-started-with-web-assembly)
+5. [Introduction to webassembly](https://dzone.com/articles/an-introduction-to-webassembly)
+6. [Building webassembly modules](https://blog.scottlogic.com/2017/10/17/wasm-mandelbrot.html)
+7. [MDN webassembly examples](https://github.com/mdn/webassembly-examples)
